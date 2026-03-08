@@ -1,0 +1,16 @@
+{
+  "name": "fsn",
+  "version": "1.0.0",
+  "description": "file sharing network within local network",
+  "license": "MIT",
+  "author": "Souvikarjun",
+  "type": "module",
+  "main": "server.js",
+  "keywords": [],
+  "scripts": {
+    "test": "\"echo \\\"Error: no test specified\\\" && exit 1\""
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
